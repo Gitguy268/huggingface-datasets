@@ -1,0 +1,39 @@
+{
+ "name": "lvw-dictate-cleanup",
+ "type": "dataset",
+ "source": "https://huggingface.co/datasets/Lucasgitguy-co/lvw-dictate-cleanup",
+ "revision": "e18fe5f62717fb3c928b1d6c3ddadd2a64f2efc6",
+ "license": "mixed-per-row",
+ "files": [
+  {
+   "path": "README.md",
+   "size": 2912,
+   "sha256": "f1af7052afbee9bda2b57b3b10a91520e47e80e512d524fe68c52f24c25f57d7",
+   "in": "git"
+  },
+  {
+   "path": "data/test.jsonl",
+   "size": 185271,
+   "sha256": "c79cd969f53b074115fa82462bd8cd2244f8d86a9cc85899142ae14e57865858",
+   "in": "git"
+  },
+  {
+   "path": "data/train.jsonl",
+   "size": 6764010,
+   "sha256": "9d80893225fddf8a146da0f841fc802c930d55d3dbea6563fafd3c90660a1617",
+   "in": "git"
+  },
+  {
+   "path": "data/valid.jsonl",
+   "size": 218406,
+   "sha256": "70189a76f51c0704f5eb204a54b58d2581122647ab44c4d32cfe3272c276d718",
+   "in": "git"
+  },
+  {
+   "path": "stats.json",
+   "size": 303,
+   "sha256": "173d1e84f998a6cb7dc80023089213661021e6741ce8cc0f4a9546ff0f04d05e",
+   "in": "git"
+  }
+ ]
+}

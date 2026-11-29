@@ -1,0 +1,18 @@
+{
+ "A-train-high-wer": 12,
+ "B-high-wer": 64,
+ "B-short": 19,
+ "leak-dropped-from-train": 0,
+ "sft-train": 14958,
+ "sft-valid": 497,
+ "test-A": 250,
+ "test-D": 194,
+ "train-A": 4488,
+ "train-B": 4500,
+ "train-C": 3970,
+ "train-D": 2000,
+ "valid-A": 250,
+ "valid-B": 73,
+ "valid-C": 74,
+ "valid-D": 100
+}
