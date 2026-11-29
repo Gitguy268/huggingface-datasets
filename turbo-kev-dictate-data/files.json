@@ -1,0 +1,165 @@
+{
+ "name": "turbo-kev-dictate-data",
+ "type": "dataset",
+ "source": "https://huggingface.co/datasets/Lucasgitguy-co/turbo-kev-dictate-data",
+ "revision": "9ccbb1074bd0d91418c23a75183b49b93013cac8",
+ "license": "mixed-per-row",
+ "files": [
+  {
+   "path": "LICENSE-CC-BY-4.0.txt",
+   "size": 18657,
+   "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2599,
+   "sha256": "c4ee340efa6b399d7a4337c8f3e3d1459d60b6c4c97e7d829d919bee37bd4e5b",
+   "in": "git"
+  },
+  {
+   "path": "audio/train.jsonl",
+   "size": 12647024,
+   "sha256": "af472e5c3c7094d4e62ee96ea344de057e98e59151d818cd48dd6b9a991bdd98",
+   "in": "git"
+  },
+  {
+   "path": "audio/valid.jsonl",
+   "size": 200180,
+   "sha256": "622d6d8bb690ab63bb6e05bd4c7050895932e63b290f26dfc8f241b72ba3dd24",
+   "in": "git"
+  },
+  {
+   "path": "eval/eval-cascade-rows.jsonl",
+   "size": 531837,
+   "sha256": "152e907e3e315430d695698554e2b82f9493ac7185c541491215e44bc2e95957",
+   "in": "git"
+  },
+  {
+   "path": "eval/eval-fused-rows.jsonl",
+   "size": 519679,
+   "sha256": "4d4e294310dae8d0f2bef59042b1554e69e6db9b4af6128d9d78e1df4be72264",
+   "in": "git"
+  },
+  {
+   "path": "eval/eval-fused-torch-subset-rows.jsonl",
+   "size": 33061,
+   "sha256": "a3cedeb0de61112705a9744a8ec43f09d33e1ac35968cea5c96cebf5b9ad546c",
+   "in": "git"
+  },
+  {
+   "path": "eval/eval-gguf-Q4_K_M-f16-rows.jsonl",
+   "size": 405498,
+   "sha256": "c26295ada9e7d0b4447d02452a08181bb99a6bb7238bd4efb89da164663e2f82",
+   "in": "git"
+  },
+  {
+   "path": "eval/eval-gguf-Q5_K_M-f16-rows.jsonl",
+   "size": 405345,
+   "sha256": "466862015b3f5052ed6290cf579a77be4662c23b8f2ecb731fa1c2078b8e08ae",
+   "in": "git"
+  },
+  {
+   "path": "eval/eval-gguf-Q5_K_M-q8_0-rows.jsonl",
+   "size": 405374,
+   "sha256": "9f43c60e64e7f73c9d92ca73171d802348096c9183de2d6dde592e185aff96c0",
+   "in": "git"
+  },
+  {
+   "path": "eval/eval-gguf-Q6_K-f16-rows.jsonl",
+   "size": 405302,
+   "sha256": "2fcf8b76a871a34527c04cdc06030f1d99ecc5198c298ffc94f947d3538f9f16",
+   "in": "git"
+  },
+  {
+   "path": "eval/eval-gguf-Q8_0-f16-rows.jsonl",
+   "size": 405363,
+   "sha256": "a3f6695f3eec2920172c47a81d39f232d58509b9c9032c8fc8c46fd26d839f0c",
+   "in": "git"
+  },
+  {
+   "path": "eval/eval-whisper-rows.jsonl",
+   "size": 520230,
+   "sha256": "64c8e027cb45488e61d1b633318ff3ae5d4f12ca52e0b0414da59619b6fa58ce",
+   "in": "git"
+  },
+  {
+   "path": "teacher/dis-test.jsonl",
+   "size": 60124,
+   "sha256": "bcaa75bdec45525afebfb405415ad539f2ab556795ecd49ed2a1839eb34a06aa",
+   "in": "git"
+  },
+  {
+   "path": "teacher/dis-train.jsonl",
+   "size": 1104822,
+   "sha256": "7c8be54b6cedb88f3b84e65236a1e228097cb6071a12decae71899156e40a38a",
+   "in": "git"
+  },
+  {
+   "path": "teacher/dis-val.jsonl",
+   "size": 62477,
+   "sha256": "eddac7d7b6cc83ebb0ffaf40eb7b9c7e1257208a3d440dcb1b50d05698a7fded",
+   "in": "git"
+  },
+  {
+   "path": "teacher/fleurs-en-test.jsonl",
+   "size": 77545,
+   "sha256": "11286334caf0ba321a28b5f9b5d32391ad8ad37d77a68e6adf454ff8e571f013",
+   "in": "git"
+  },
+  {
+   "path": "teacher/fleurs-en-train.jsonl",
+   "size": 316484,
+   "sha256": "9433a442fe88e20ad9964a5373f474307f435998628b16d7ad75527353feaec9",
+   "in": "git"
+  },
+  {
+   "path": "teacher/fleurs-multi.jsonl",
+   "size": 53139,
+   "sha256": "3a2b718840dfa5ab8592b86e58c556b418db0b401b2b0bc08c69de03bbbaac02",
+   "in": "git"
+  },
+  {
+   "path": "teacher/long.jsonl",
+   "size": 6672,
+   "sha256": "146828c1075166cd51aa0ddb0f1a2152731765f86bb22490bee21263b588e747",
+   "in": "git"
+  },
+  {
+   "path": "teacher/ls-clean-300.jsonl",
+   "size": 59477,
+   "sha256": "08336688e708ff3f0ac04f8d4780081688734df76bfbea7c04fb812af9e2ea32",
+   "in": "git"
+  },
+  {
+   "path": "teacher/ls-train.jsonl",
+   "size": 3552494,
+   "sha256": "893bd29a9967d7961470406465d31244764677ccbf66fdce018dcfe30625c95c",
+   "in": "git"
+  },
+  {
+   "path": "teacher/say-test.jsonl",
+   "size": 42741,
+   "sha256": "e73ce5cf5c23d049642ab2944445ac17f3517bbaab0dae96ed4e3e2c47946806",
+   "in": "git"
+  },
+  {
+   "path": "teacher/vox-en-train.jsonl",
+   "size": 1258548,
+   "sha256": "57fc554a5858b46d3722694a3d375ed0fa153af049ffc877ddb0cc5a2394371b",
+   "in": "git"
+  },
+  {
+   "path": "text/train.jsonl",
+   "size": 2325628,
+   "sha256": "4424aa1febdfcc3a327dd7d9801633d9e88dc7efed420aa8977bb2438fd601c6",
+   "in": "git"
+  },
+  {
+   "path": "text/valid.jsonl",
+   "size": 173793,
+   "sha256": "0d41abf220d13175f297a17979ae5d7cdfdd7adbe54cb5c2ee6396b920484df5",
+   "in": "git"
+  }
+ ]
+}
