@@ -1,0 +1,39 @@
+{
+ "name": "fleet-clean-tags",
+ "type": "dataset",
+ "source": "https://huggingface.co/datasets/Lucasgitguy-co/fleet-clean-tags",
+ "revision": "9640657fd31f3011106977dc1f15f9188dc53724",
+ "license": "cc-by-4.0",
+ "files": [
+  {
+   "path": "README.md",
+   "size": 2188,
+   "sha256": "65808f408bb8a650e1d46996d9788a72c26d7bbe97cafda5a73d6be6100e0370",
+   "in": "git"
+  },
+  {
+   "path": "data/test.jsonl",
+   "size": 1291665,
+   "sha256": "fc6a41a14e01b03a4fa65c2c571fcb10ff9d22fee05c7a60ebb3b770f73c1085",
+   "in": "git"
+  },
+  {
+   "path": "data/train.jsonl",
+   "size": 23309154,
+   "sha256": "c32b0cc5d482a44c81cc17dcd37c3ad2736869fded81ec8441d9f57f962d9334",
+   "in": "git"
+  },
+  {
+   "path": "data/validation.jsonl",
+   "size": 1259767,
+   "sha256": "279b864479e1e815b5946d26ba49573425c5b030a333c056db58ca7353bfebe1",
+   "in": "git"
+  },
+  {
+   "path": "stats.json",
+   "size": 814,
+   "sha256": "b18187ce7b16d5e180436b952bc3771397bebd603e05a1ec6e5f8036b39ba296",
+   "in": "git"
+  }
+ ]
+}
