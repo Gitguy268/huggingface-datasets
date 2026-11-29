@@ -1,0 +1,23 @@
+{
+  "source": "mermaid-text-en-nl/data/train.jsonl",
+  "source_sha256": "fdebf38e69aac3d015c255943f96ebee35fdaecec8599de0a608dd4ebddaa356",
+  "duplicates_removed": 55,
+  "counts": {
+    "train": 5407,
+    "validation": 284
+  },
+  "types": {
+    "flowchart": 1526,
+    "mindmap": 1156,
+    "sequence": 788,
+    "class": 500,
+    "pie": 294,
+    "er": 387,
+    "gantt": 309,
+    "state": 447,
+    "timeline": 284
+  },
+  "images": "Synthetic classic and hand-drawn Mermaid renders; not real sketches",
+  "train_images": 450,
+  "validation_images": 87
+}
