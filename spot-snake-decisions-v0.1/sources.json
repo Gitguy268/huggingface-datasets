@@ -1,0 +1,22 @@
+{
+  "spot_snake": "5b24803abfca74e3690836a7695b1f175bb34b7b",
+  "llama_cpp": "1b6935b227b9f9aa89deea8016c0e208f547446f",
+  "models": {
+    "d1-3B": [
+      "LiquidAI/d1-3B",
+      "051bcc464b01b9f92942b364d9586b0ef5912432"
+    ],
+    "d1-2B": [
+      "LiquidAI/d1-2B",
+      "10e7671d44e4b37700020b1eed3f594c5f2af0b4"
+    ],
+    "minimind": [
+      "cnfeichen/minimind-jev-v0.1",
+      "fa26d3e20fb7794da500f0311955606f820b6e90"
+    ],
+    "encoder": [
+      "BAAI/bge-small-zh-v1.5",
+      "7999e1d3359715c523056ef9478215996d62a620"
+    ]
+  }
+}

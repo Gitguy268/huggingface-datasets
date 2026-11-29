@@ -1,0 +1,10 @@
+torch>=2.6,<3
+torchvision
+transformers>=5.22,<6
+huggingface_hub
+safetensors
+sentence-transformers
+Pillow
+numpy
+fastapi
+uvicorn

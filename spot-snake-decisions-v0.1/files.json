@@ -1,0 +1,207 @@
+{
+ "name": "spot-snake-decisions-v0.1",
+ "type": "dataset",
+ "source": "https://huggingface.co/datasets/Lucasgitguy-co/spot-snake-decisions-v0.1",
+ "revision": "7f8425c8bd3c91c0443c70ee1b03f0130308dc55",
+ "license": "mit",
+ "files": [
+  {
+   "path": ".gitignore",
+   "size": 80,
+   "sha256": "4812f1ae916fa76db870a022fdcf3731986a2becc874de10e6f3ee78475b7954",
+   "in": "git"
+  },
+  {
+   "path": "INSTRUCTIONS.md",
+   "size": 11540,
+   "sha256": "2f2605e898c68f12585ea2ec1fba5e46a056d6bb98d39943b557cb25980055bc",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE",
+   "size": 1075,
+   "sha256": "24badef04222e448f517c3a549d09d59b90cd70972b5d3e23a81ff1c6f3f69b3",
+   "in": "git"
+  },
+  {
+   "path": "LICENSING.md",
+   "size": 1713,
+   "sha256": "80f4f451b68432343aa8cc994f75a954357fc33c0379eca1cae1f06601fc9239",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2869,
+   "sha256": "1e2a51cecc9d2ee3ef03c4ddc209add98aa740a93dd374cda97df0102c8582f2",
+   "in": "git"
+  },
+  {
+   "path": "RELEASE_NOTES.md",
+   "size": 2085,
+   "sha256": "466c2c0a289baa41f93e6db02cd26904c8c1f2810e6db54737ead881e73e520f",
+   "in": "git"
+  },
+  {
+   "path": "VALIDATION.md",
+   "size": 4670,
+   "sha256": "2c0117c03eebfbf6f39ef6602162f0eeb21f7ebdc00670dd2be787292732512b",
+   "in": "git"
+  },
+  {
+   "path": "data/LICENSE",
+   "size": 1075,
+   "sha256": "24badef04222e448f517c3a549d09d59b90cd70972b5d3e23a81ff1c6f3f69b3",
+   "in": "git"
+  },
+  {
+   "path": "data/NOTICE",
+   "size": 16282,
+   "sha256": "773d5bb9c44de1bc5d57971d403d7dd4a84a34f04935ccfe2207932c5d52aee3",
+   "in": "git"
+  },
+  {
+   "path": "data/provenance.json",
+   "size": 343,
+   "sha256": "21ab04dbbecbdaa408a88f1baad5a8efd92eb192347a7e73a0233b7f5011066e",
+   "in": "git"
+  },
+  {
+   "path": "data/test.jsonl",
+   "size": 784152,
+   "sha256": "38401c992cefe3cb5574f67a8730666a735ff9828fb715c20f23208dce5a45e0",
+   "in": "git"
+  },
+  {
+   "path": "data/train.jsonl",
+   "size": 6492617,
+   "sha256": "775d47e6204a29122efd019635ebf29a639c95e21c6b098cf2e1e6522ab7136e",
+   "in": "git"
+  },
+  {
+   "path": "data/validation.jsonl",
+   "size": 823430,
+   "sha256": "64226dd8c30f51c1b3fa360ebef134e5431dc22f44010c5e840f4ee416f4ba45",
+   "in": "git"
+  },
+  {
+   "path": "licenses/Apache-2.0.txt",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "licenses/BGE-MIT.txt",
+   "size": 1065,
+   "sha256": "587a673933425dbc36ec61268d3b954051b2d3ef3c9b322ede357976055ffdd5",
+   "in": "git"
+  },
+  {
+   "path": "licenses/d1-2B-LFM-1.0.txt",
+   "size": 10574,
+   "sha256": "4d28ca14dedc0b3d0fcc2b3339f0e79931faa33874f3d24f522183a8fc70068c",
+   "in": "git"
+  },
+  {
+   "path": "licenses/d1-3B-LFM-1.0.txt",
+   "size": 10574,
+   "sha256": "4d28ca14dedc0b3d0fcc2b3339f0e79931faa33874f3d24f522183a8fc70068c",
+   "in": "git"
+  },
+  {
+   "path": "licenses/minimind-MIT.txt",
+   "size": 1074,
+   "sha256": "651857b8350dbb264677ddd01b2d91d30385f9b29f36bc90b6e648ef9e73984d",
+   "in": "git"
+  },
+  {
+   "path": "licenses/spot-snake-MIT.txt",
+   "size": 1075,
+   "sha256": "24badef04222e448f517c3a549d09d59b90cd70972b5d3e23a81ff1c6f3f69b3",
+   "in": "git"
+  },
+  {
+   "path": "licenses/spot-snake-NOTICE.txt",
+   "size": 16282,
+   "sha256": "773d5bb9c44de1bc5d57971d403d7dd4a84a34f04935ccfe2207932c5d52aee3",
+   "in": "git"
+  },
+  {
+   "path": "requirements.txt",
+   "size": 127,
+   "sha256": "4d3a8c81c1f34b78f742834f0a1b35a6ff62441c2b335484bfd88cab98345bb8",
+   "in": "git"
+  },
+  {
+   "path": "scripts/common.py",
+   "size": 10630,
+   "sha256": "ad2bf610f3e93a01bb3b7c42c97857c34616b07ee8f7346ccd4015da036a5149",
+   "in": "git"
+  },
+  {
+   "path": "scripts/convert_gguf.py",
+   "size": 2838,
+   "sha256": "e3332170c9076bd8a96c4266617e3390fe919e011397a80c84b4533292519768",
+   "in": "git"
+  },
+  {
+   "path": "scripts/dataset.mjs",
+   "size": 3233,
+   "sha256": "9d8b555bbef41b3785c719cc2643d724c40490948d3e37cd35ed29c0e16cf3aa",
+   "in": "git"
+  },
+  {
+   "path": "scripts/export_gguf.sh",
+   "size": 2377,
+   "sha256": "ba2d78289e23e46c25b0fd45638adea5a05bbbc9a2cee004a3a1b25bc3dd0daa",
+   "in": "git"
+  },
+  {
+   "path": "scripts/patch_game.py",
+   "size": 1421,
+   "sha256": "4baa6318a77443da45971e6c870d45dd02f5b0fdbf209790efd04b386094af47",
+   "in": "git"
+  },
+  {
+   "path": "scripts/publish_hf.py",
+   "size": 4234,
+   "sha256": "e42e920d4949c9945615c78303b43249e224dd905c1cc2bcd67e12857c77e6ac",
+   "in": "git"
+  },
+  {
+   "path": "scripts/recover_d1.py",
+   "size": 3930,
+   "sha256": "4b52baf485f30e1d2042b5a37beea267789cf55003f35617998a655251682d3d",
+   "in": "git"
+  },
+  {
+   "path": "scripts/serve.py",
+   "size": 3130,
+   "sha256": "fb2b3faef5e8a793b3e15304eeb613ec2b194878e0447a59689878962886bdfd",
+   "in": "git"
+  },
+  {
+   "path": "scripts/train_d1.py",
+   "size": 9668,
+   "sha256": "ed03440660203385bbfcc0d2859202332501553c12e05512b1a1b172f3dd2894",
+   "in": "git"
+  },
+  {
+   "path": "scripts/train_mini.py",
+   "size": 4175,
+   "sha256": "434a610497d3777f08fbb18c7aa4055feef1d7f9dd18ad4f19dd0c7baea9e5e5",
+   "in": "git"
+  },
+  {
+   "path": "scripts/verify_gguf.py",
+   "size": 2471,
+   "sha256": "0fa901ac05fa5e60d84bda5030b71c50c9200ee68cdc8ff90a6a53aa2d01a1ec",
+   "in": "git"
+  },
+  {
+   "path": "sources.json",
+   "size": 546,
+   "sha256": "44547a077b0d52158924264d3b56fba3ec3a4cf732936e0d5ce7d4121e8ad768",
+   "in": "git"
+  }
+ ]
+}

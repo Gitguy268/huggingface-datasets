@@ -1,0 +1,8 @@
+.venv/
+.venv-gguf/
+vendor/
+models/
+release-assets/
+__pycache__/
+*.pyc
+.DS_Store

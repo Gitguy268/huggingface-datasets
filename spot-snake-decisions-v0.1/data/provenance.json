@@ -1,0 +1,12 @@
+{
+  "episodes": 300,
+  "game_revision": "5b24803abfca74e3690836a7695b1f175bb34b7b",
+  "teacher": "max reachable room among aiQuestion candidates, then continue straight if tied; remaining ties accepted",
+  "skipped_all_tied": 225,
+  "skipped_duplicates": 16791,
+  "splits": {
+    "train": 14110,
+    "validation": 1785,
+    "test": 1708
+  }
+}
