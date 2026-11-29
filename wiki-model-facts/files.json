@@ -1,0 +1,110 @@
+{
+ "name": "wiki-model-facts",
+ "type": "dataset",
+ "source": "https://huggingface.co/datasets/Lucasgitguy-co/wiki-model-facts",
+ "revision": "eb8d17dba4ae99a0bfdd2f011da342395d2d3495",
+ "license": "cc-by-sa-4.0",
+ "files": [
+  {
+   "path": "README.md",
+   "size": 2409,
+   "sha256": "a7e6c26ad2e7b14aec18aba4f60baba3c34517a300473207e08ac8729abde07f",
+   "in": "git"
+  },
+  {
+   "path": "articles/wiki.jsonl.gz",
+   "size": 187400124,
+   "sha256": "67491ecbe8096f5b530ad0ca1f87f2085192d30b3cfe54ece8cd6dc369cf384d",
+   "in": "release",
+   "assets": [
+    {
+     "name": "articles__wiki.jsonl.gz",
+     "size": 187400124,
+     "sha256": "67491ecbe8096f5b530ad0ca1f87f2085192d30b3cfe54ece8cd6dc369cf384d"
+    }
+   ]
+  },
+  {
+   "path": "index/bm25/data.csc.index.npy",
+   "size": 120200560,
+   "sha256": "cf2a70387babe2a8b332901529ac02cfc42550f77e73b47f3c9b8d96cc5a165a",
+   "in": "release",
+   "assets": [
+    {
+     "name": "index__bm25__data.csc.index.npy",
+     "size": 120200560,
+     "sha256": "cf2a70387babe2a8b332901529ac02cfc42550f77e73b47f3c9b8d96cc5a165a"
+    }
+   ]
+  },
+  {
+   "path": "index/bm25/indices.csc.index.npy",
+   "size": 120200560,
+   "sha256": "172ec84ef5042cb40fcadde44c0b58ab35f86fb5bc4f382b570311e83e0bc099",
+   "in": "release",
+   "assets": [
+    {
+     "name": "index__bm25__indices.csc.index.npy",
+     "size": 120200560,
+     "sha256": "172ec84ef5042cb40fcadde44c0b58ab35f86fb5bc4f382b570311e83e0bc099"
+    }
+   ]
+  },
+  {
+   "path": "index/bm25/indptr.csc.index.npy",
+   "size": 5920176,
+   "sha256": "4fb5787fd45317b694a2089db4d4ce1186d3a877c4c6a0b836bc0211d677ab5e",
+   "in": "git"
+  },
+  {
+   "path": "index/bm25/params.index.json",
+   "size": 225,
+   "sha256": "774a5ea13852da0df1f7391bb6c4ac046ee2407f97cacb8b5daac6acf1f6762a",
+   "in": "git"
+  },
+  {
+   "path": "index/bm25/vocab.index.json",
+   "size": 14535888,
+   "sha256": "b81b79eca039521955dd3a0124770da1585969403fd570c1c5cebfe2a3c1d73b",
+   "in": "git"
+  },
+  {
+   "path": "index/docs.sqlite",
+   "size": 338231296,
+   "sha256": "e93910a801ad4c88b7e67d007c330b99e94590160cce276ba7176747d3aa4ed1",
+   "in": "release",
+   "assets": [
+    {
+     "name": "index__docs.sqlite",
+     "size": 338231296,
+     "sha256": "e93910a801ad4c88b7e67d007c330b99e94590160cce276ba7176747d3aa4ed1"
+    }
+   ]
+  },
+  {
+   "path": "tasks/test.jsonl.gz",
+   "size": 5180735,
+   "sha256": "03bf4770c6c3f3faa0bf3a853718526af8f7e644672f7cfc6491b843fe3d1dd4",
+   "in": "git"
+  },
+  {
+   "path": "tasks/train.jsonl.gz",
+   "size": 247374235,
+   "sha256": "789d4ac4012260b54c5ca1c88ea114c9ad7afde825ebd07c4a445a7914f64ffe",
+   "in": "release",
+   "assets": [
+    {
+     "name": "tasks__train.jsonl.gz",
+     "size": 247374235,
+     "sha256": "789d4ac4012260b54c5ca1c88ea114c9ad7afde825ebd07c4a445a7914f64ffe"
+    }
+   ]
+  },
+  {
+   "path": "tasks/val.jsonl.gz",
+   "size": 2559897,
+   "sha256": "3ec4fcbd7866983d37b2ad1273288d80ecc044cd58ab7c62a976f4f5e2d28926",
+   "in": "git"
+  }
+ ]
+}
