@@ -1,0 +1,80 @@
+{
+  "source_dataset": "Lucasgitguy-co/spot-snake-decisions-v0.1",
+  "source_revision": "7f8425c8bd3c91c0443c70ee1b03f0130308dc55",
+  "game_revision": "5b24803abfca74e3690836a7695b1f175bb34b7b",
+  "splits": {
+    "train": {
+      "rows": 6000,
+      "scenarios": 6000,
+      "kinds": {
+        "heading_wins": 1000,
+        "heading_unavailable": 1000,
+        "legacy": 2000,
+        "heading_loses": 1000,
+        "equal_room": 1000
+      },
+      "languages": {
+        "nl": 2000,
+        "en": 4000
+      },
+      "heading_agreement": 0.7478333333333333,
+      "food_agreement": 0.4165
+    },
+    "validation": {
+      "rows": 1785,
+      "scenarios": 1785,
+      "kinds": {
+        "legacy": 1785
+      },
+      "languages": {
+        "en": 1785
+      },
+      "heading_agreement": 0.9983193277310924,
+      "food_agreement": 0.48627450980392156
+    },
+    "test": {
+      "rows": 1708,
+      "scenarios": 1708,
+      "kinds": {
+        "legacy": 1708
+      },
+      "languages": {
+        "en": 1708
+      },
+      "heading_agreement": 0.9994145199063232,
+      "food_agreement": 0.4894613583138173
+    },
+    "challenge_validation": {
+      "rows": 1450,
+      "scenarios": 725,
+      "kinds": {
+        "heading_loses": 250,
+        "heading_unavailable": 400,
+        "heading_wins": 400,
+        "equal_room": 400
+      },
+      "languages": {
+        "en": 725,
+        "nl": 725
+      },
+      "heading_agreement": 0.6731034482758621,
+      "food_agreement": 0.3724137931034483
+    },
+    "challenge_test": {
+      "rows": 1600,
+      "scenarios": 800,
+      "kinds": {
+        "heading_loses": 400,
+        "heading_unavailable": 400,
+        "heading_wins": 400,
+        "equal_room": 400
+      },
+      "languages": {
+        "en": 800,
+        "nl": 800
+      },
+      "heading_agreement": 0.6275,
+      "food_agreement": 0.39
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+ "name": "spot-snake-decisions-v0.2",
+ "type": "dataset",
+ "source": "https://huggingface.co/datasets/Lucasgitguy-co/spot-snake-decisions-v0.2",
+ "revision": "fac6e95c8e22a2db4e2dd10e80702974b1e90a61",
+ "license": "mit",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 1075,
+   "sha256": "24badef04222e448f517c3a549d09d59b90cd70972b5d3e23a81ff1c6f3f69b3",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 16282,
+   "sha256": "773d5bb9c44de1bc5d57971d403d7dd4a84a34f04935ccfe2207932c5d52aee3",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 3169,
+   "sha256": "db3d2998ad7aaeec103106991ec8ff6a17740499deea05cd6443bc55de54043f",
+   "in": "git"
+  },
+  {
+   "path": "challenge_test.jsonl",
+   "size": 1256794,
+   "sha256": "6460a88c7ed44845a60f7ddac8c7c2094b5665ab08de9f7a7800a7bd224b88d6",
+   "in": "git"
+  },
+  {
+   "path": "challenge_validation.jsonl",
+   "size": 1135301,
+   "sha256": "27454be0b680a9081aa54cea5b92df603dcc75813a83152531e61846cd78fd5d",
+   "in": "git"
+  },
+  {
+   "path": "provenance.json",
+   "size": 1855,
+   "sha256": "3d3e5c46e59817ce137d9bb6b472bc34b7bf5b949f02a3faf0f5b8f03ab2fba2",
+   "in": "git"
+  },
+  {
+   "path": "test.jsonl",
+   "size": 1210529,
+   "sha256": "67c28ea185d78a551e898179e3a02669cd9603a4c65d25b18634d4d1bf753bce",
+   "in": "git"
+  },
+  {
+   "path": "train.jsonl",
+   "size": 4558309,
+   "sha256": "b4e96d633203426ad82695b9e0d8ed1d74c8ceb2ad9b1e9b7449b4f1a0459bab",
+   "in": "git"
+  },
+  {
+   "path": "validation.jsonl",
+   "size": 1269176,
+   "sha256": "c363b54fc6e3bf52e3ad4ca13adb9a88ccd0f0e2501feb49840c983dabffe29c",
+   "in": "git"
+  }
+ ]
+}
