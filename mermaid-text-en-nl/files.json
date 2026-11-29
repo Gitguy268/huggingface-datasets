@@ -1,0 +1,57 @@
+{
+ "name": "mermaid-text-en-nl",
+ "type": "dataset",
+ "source": "https://huggingface.co/datasets/Lucasgitguy-co/mermaid-text-en-nl",
+ "revision": "1e92352dcbfd5f37f35a746ac93495e9bb28dc7d",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "CHANGELOG.md",
+   "size": 293,
+   "sha256": "b399b682573e0b01bdd0948549a838f475650cdc9f0633e6db30e2b05056a673",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE-upstream",
+   "size": 1078,
+   "sha256": "58f6aa106400208ad904717cb4f9301a922d80f482504bd6e9b6728005e7780a",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 408,
+   "sha256": "061e31b67ef10611f097c337e48938ab68389a4356dafe22163cf4a7d94cec11",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2369,
+   "sha256": "9a9435b3bb47d0a27f8f16a21c065ad5ee8955454f9db443d249db8af390f4e5",
+   "in": "git"
+  },
+  {
+   "path": "data/train.jsonl",
+   "size": 4694580,
+   "sha256": "fdebf38e69aac3d015c255943f96ebee35fdaecec8599de0a608dd4ebddaa356",
+   "in": "git"
+  },
+  {
+   "path": "docs/FILE_STRUCTURE.md",
+   "size": 619,
+   "sha256": "f9549e6ff4a0af87e36dfdfb5a1c62397b85eac5281dae503544174628e145bf",
+   "in": "git"
+  },
+  {
+   "path": "docs/PROVENANCE.md",
+   "size": 524,
+   "sha256": "b098b3b6b82d82536d5e2d941333dd6bf41a5c7dd9d38260b9947931854348df",
+   "in": "git"
+  }
+ ]
+}
