@@ -1,0 +1,27 @@
+{
+ "name": "k2-horizon-system1-distill",
+ "type": "dataset",
+ "source": "https://huggingface.co/datasets/Lucasgitguy-co/k2-horizon-system1-distill",
+ "revision": "6dd594f0f900fba76d6a50b7594e40e3732dc7d1",
+ "license": "mixed-per-row",
+ "files": [
+  {
+   "path": "README.md",
+   "size": 1603,
+   "sha256": "095b746a5221d6f7dc6bb23e2466da0e50f1fc0a94e039fe4bd1ddf0f4db981a",
+   "in": "git"
+  },
+  {
+   "path": "train.jsonl",
+   "size": 194128,
+   "sha256": "e35966749cfa0c1a4b8dd7878500fb561bf5df8a67cdcaae0a0d34c0f3a26fe4",
+   "in": "git"
+  },
+  {
+   "path": "validation.jsonl",
+   "size": 14933,
+   "sha256": "41910a78d5033fd35bb688dce95f1cc40cecd64efbb6906092b626fb74aa00a9",
+   "in": "git"
+  }
+ ]
+}
